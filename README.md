@@ -14,9 +14,11 @@ even if it never runs.
 Every nav tab/section from the 2026 site is still live; only the 2026-specific
 details inside each were swapped for "coming soon" copy pointing to
 `@legacy.jam` on Instagram (tickets, battle registration, schedule, Travel's
-confirmed Generations Partner logos, Partners & Funders logos). **Nothing was
-deleted** — the full original 2026 copy (prices, schedule, prizes, partner
-logos) is preserved in `index.html` as HTML comments marked
+confirmed Generations Partner logos). The Partners & Funders logo rows were
+restored shortly after, labeled "Our 2026 partners — the 2027 lineup is
+still being confirmed." **Nothing was deleted** — the full original 2026
+copy (prices, schedule, prizes) is preserved in `index.html` as HTML
+comments marked
 `<!-- ARCHIVED 2026: ... -->`, in place inside each section, ready to restore
 or adapt as a template once 2027 (or a future year's) details are confirmed.
 A new `past-events.html` page summarizes the 2026 event (stats, artists,

@@ -20,6 +20,11 @@ Save the Date placeholder**, not a fully-detailed event page:
 - Tickets, battle registration and the full schedule are all "to be launched
   soon" / "to be announced soon." Every ticketing/registration button
   currently links to Instagram as a placeholder, not Eventbrite/BreakKonnect.
+- **Exception:** the Partners &amp; Funders logo rows were restored to live
+  (un-archived) shortly after the initial transition, labeled "Our 2026
+  partners — the 2027 lineup is still being confirmed" so they're not read
+  as a 2027 confirmation. Travel's Generations Partners logo row is still
+  archived/"coming soon," unlike Partners &amp; Funders.
 - The rest of this document (sections 1+) describes the **archived Oct 2026
   content** — exact prices, schedule, prizes, judges, partner logos. That
   content was NOT deleted: it's preserved in `index.html` as HTML comments
