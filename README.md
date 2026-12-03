@@ -1,9 +1,27 @@
-# Legacy Jam 2026 — Website
+# Legacy Jam — Website
 
-A simple, accessible, single-page website for **Legacy Jam** (October 23–25, 2026, Toronto).
-No build step — just `index.html` + `style.css` + `assets/`. The only JavaScript is a
-~10-line progressive enhancement that shows/hides the back-to-top button; the button's
-`href="#top"` link works with plain CSS scrolling even if it never runs.
+A simple, accessible, single-page website for **Legacy Jam**. The October 2026 event has
+concluded; the site is currently a **2027 "Save the Date" placeholder** (September 24–26,
+2027, Toronto, Battle Day Saturday Sept 25 at 918 Bathurst St) — see "2026 → 2027
+transition" below. No build step — just `index.html` + `style.css` + `assets/`, plus
+standalone pages `volunteer.html`, `generations-partner.html` and `past-events.html`.
+The only JavaScript is a ~10-line progressive enhancement that shows/hides the
+back-to-top button; the button's `href="#top"` link works with plain CSS scrolling
+even if it never runs.
+
+## 2026 → 2027 transition
+
+Every nav tab/section from the 2026 site is still live; only the 2026-specific
+details inside each were swapped for "coming soon" copy pointing to
+`@legacy.jam` on Instagram (tickets, battle registration, schedule, Travel's
+confirmed Generations Partner logos, Partners & Funders logos). **Nothing was
+deleted** — the full original 2026 copy (prices, schedule, prizes, partner
+logos) is preserved in `index.html` as HTML comments marked
+`<!-- ARCHIVED 2026: ... -->`, in place inside each section, ready to restore
+or adapt as a template once 2027 (or a future year's) details are confirmed.
+A new `past-events.html` page summarizes the 2026 event (stats, artists,
+links) and is linked from the nav and footer as "Past Events". See
+`CONTENT.md` section 0 for the full rundown.
 
 **Design:** gold-on-navy palette pulled from the Legacy Jam logo set (deep navy `#0c111c`,
 cream `#f4e9cf`, gold `#e4c73d`, maroon `#64251e`), with a script typeface (Yellowtail) echoing

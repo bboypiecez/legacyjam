@@ -6,6 +6,35 @@ places if you change the message.
 
 ---
 
+## 0. Current site state: 2027 "Save the Date" placeholder
+
+The October 2026 event has concluded. `index.html` is currently a **2027
+Save the Date placeholder**, not a fully-detailed event page:
+
+- **Save the date:** September 24–26, 2027 · Toronto. Battle Day is
+  Saturday, September 25 at 918 Bathurst St (same venue as 2026).
+- Every nav tab/section from 2026 stays on the page (Tickets, Battles,
+  Schedule, Travel, Partners, About) — only the 2026-specific details inside
+  each are swapped for "coming soon" copy pointing to `@legacy.jam` on
+  Instagram, using the new `.coming-soon` notice style (dashed gold border).
+- Tickets, battle registration and the full schedule are all "to be launched
+  soon" / "to be announced soon." Every ticketing/registration button
+  currently links to Instagram as a placeholder, not Eventbrite/BreakKonnect.
+- The rest of this document (sections 1+) describes the **archived Oct 2026
+  content** — exact prices, schedule, prizes, judges, partner logos. That
+  content was NOT deleted: it's preserved in `index.html` as HTML comments
+  marked `<!-- ARCHIVED 2026: ... -->` directly inside each section, in the
+  same place it used to render live. Use it as a template once 2027 (or a
+  future year's) details are confirmed — restore/adapt the commented markup
+  rather than rebuilding each section from scratch.
+- A new standalone page, `past-events.html`, summarizes the 2026 event for
+  visitors (by-the-numbers stats, artists/guests involved, a Watch & See
+  block linking to Instagram pending real photo/video links, and a condensed
+  weekend recap). It's linked from the main nav as "Past Events" and from
+  the footer.
+
+---
+
 ## 1. Core messaging
 
 **Event name:** Legacy Jam 2026
