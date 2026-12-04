@@ -109,9 +109,11 @@ a test submission through each form and confirm the activation email lands
   plus an inline hint on the "12:00 PM Arrive · register" schedule line.
 - **Oct 25 (Sun)** — Workshops & Panels, Unity Studio, 1560 Yonge St Suite 204, Toronto (wheelchair accessible) — cyphers, 2 panel discussions ("Each One Teach One: Mentors, Parents & the Legacy We Leave" with Lazylegz; "Building Breaking Careers: Skills, Mindsets & Pathways" with Phil Wizard, additional panelists TBA), 2 workshops: Workshop 1 "Creativity" taught by Ronnie (Full Force, SuperCr3w, 7 Commandoz, SuperWockeez, District Arts), Workshop 2 "From Foundation to Style" taught by Puzzles (Supernaturalz, Nooma Space Academy)
 - **Battles** — Generations (2v2 teacher×student, 10-yr age gap), Youth Cypher (Under 19), Pro Cypher (19+); Legacy Exchanges (Canada vs. international) is a showcase, not a competitive battle — lives in "The Festival" copy
-- **Prizes** — Youth + Pro winners: flight & entry to Outbreak Europe 2027
-- **Judges** — Ronnie (Full Force), MGability
+- **Prizes** — Pro Cypher winner: flight to Outbreak Europe 2027. Youth Cypher winner: Youth is the Future Camp + flight to Outbreak Europe 2027. Generations Battle: $2,500 cash purse.
+- **2026 winners** — Generations Battle: Stray Curt & Gryffin. Pro Cypher Battle: Mas. Youth Cypher Battle: Amp.
+- **Judges** — Ronnie (Full Force), MGability, Mezu, Puzzles, Momo, Toby
 - **MCs** — Boobjester, Switch B, Benzo
+- **Panel Moderator** — Piecez
 - **Legacy Exchange showcases that actually ran** — Riko vs Konatsu, East vs West Coast Youth Battle (an earlier draft had planned Madtrack vs Stripes and TIFF vs Logistx; those did not happen, and Logistx did not judge)
 - **DJs** — Timber, B Bad; B Bad & Switch B for the Legacy Party
 - **Funders** — Toronto Arts Council
